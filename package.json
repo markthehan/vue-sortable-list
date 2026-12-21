@@ -1,0 +1,17 @@
+{
+  "name": "vue-sortable-list",
+  "version": "0.1.0",
+  "description": "Vue 3 composable and component for accessible pointer- and keyboard-driven sortable lists.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Clara Moreau",
+  "files": [
+    "src"
+  ],
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "peerDependencies": {
+    "vue": "^3.4.0"
+  }
+}
